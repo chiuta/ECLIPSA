@@ -3,7 +3,7 @@
   "slug": "eclipsa",
   "name": "ECLIPSA — casa ta la eclipsa de Soare sau de Lună",
   "version": "2.2.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "Calculează pe ce casă astrologică natală a căzut o eclipsă de Soare sau de Lună (semne întregi, case egale sau Placidus). Calcul local, offline, fără cont. Astrologia nu are validare științifică.",
   "egress": [],
   "permissions": [
@@ -16,8 +16,8 @@
   "storageKeys": [
     "eclipsa.lang"
   ],
-  "sizeBytes": 1214618,
-  "sha256": "cb6b7c1f861691391c7fef1b13e6c11e47db24da49f0263ee7ef2e63d7659353",
+  "sizeBytes": 1214678,
+  "sha256": "a567f9152c518f98085a35198b25b2cd9688b40aaed0433f1dc116d58f0c1742",
   "csp": {
     "present": true,
     "directives": {
@@ -30,7 +30,8 @@
       "form-action": "'none'",
       "base-uri": "'none'",
       "manifest-src": "'self'",
-      "worker-src": "'self'"
+      "worker-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
