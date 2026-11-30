@@ -16,8 +16,8 @@
   "storageKeys": [
     "eclipsa.lang"
   ],
-  "sizeBytes": 1214678,
-  "sha256": "a567f9152c518f98085a35198b25b2cd9688b40aaed0433f1dc116d58f0c1742",
+  "sizeBytes": 1218207,
+  "sha256": "0ca261e59276cf7eb5cc8cd60c1ea66958f32e7f7e2b5ae9925d703ea336d14e",
   "csp": {
     "present": true,
     "directives": {
