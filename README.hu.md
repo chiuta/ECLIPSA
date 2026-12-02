@@ -98,7 +98,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg böngészőben.
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt. Harmadik felek: az új panelen a kontinensek körvonala a Natural Earth-ből származik (közkincs), ritkítva; az `FFF.ephem` és az `fff-kit` a szerző kódja.
+Apache-2.0 — lásd a LICENSE fájlt. Harmadik felek: az új panelen a kontinensek körvonala a Natural Earth-ből származik (közkincs), ritkítva; az `FFF.ephem` és az `fff-kit` a szerző kódja.
 
 ## Szerző
 

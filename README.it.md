@@ -98,7 +98,7 @@ Scarica `index.html` e aprilo nel browser.
 
 ## Licenza
 
-MIT — vedi il file LICENSE. Terzi: il contorno dei continenti nel nuovo pannello proviene da Natural Earth (pubblico dominio), decimato; `FFF.ephem` e `fff-kit` sono codice dell'autore.
+Apache-2.0 — vedi il file LICENSE. Terzi: il contorno dei continenti nel nuovo pannello proviene da Natural Earth (pubblico dominio), decimato; `FFF.ephem` e `fff-kit` sono codice dell'autore.
 
 ## Autore
 

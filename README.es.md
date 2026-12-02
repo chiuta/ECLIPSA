@@ -98,7 +98,7 @@ Descarga `index.html` y ábrelo en un navegador.
 
 ## Licencia
 
-MIT — consulta el archivo LICENSE. Terceros: el contorno de los continentes del panel nuevo procede de Natural Earth (dominio público), decimado; `FFF.ephem` y `fff-kit` son código del autor.
+Apache-2.0 — consulta el archivo LICENSE. Terceros: el contorno de los continentes del panel nuevo procede de Natural Earth (dominio público), decimado; `FFF.ephem` y `fff-kit` son código del autor.
 
 ## Autor
 

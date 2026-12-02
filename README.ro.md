@@ -106,7 +106,7 @@ Descarcă `index.html` și deschide-l în browser.
 
 ## Licență
 
-MIT — vezi fișierul LICENSE. Terți: conturul continentelor din panoul nou provine din Natural Earth (domeniu public), decimat; `FFF.ephem` și `fff-kit` sunt codul autorului.
+Apache-2.0 — vezi fișierul LICENSE. Terți: conturul continentelor din panoul nou provine din Natural Earth (domeniu public), decimat; `FFF.ephem` și `fff-kit` sunt codul autorului.
 
 ## Autor
 

@@ -102,7 +102,7 @@ Download `index.html` and open it in a browser.
 
 ## License
 
-MIT — see the LICENSE file. Third parties: the continents' outline in the new panel comes from Natural Earth (public domain), decimated; `FFF.ephem` and `fff-kit` are the author's code.
+Apache-2.0 — see the LICENSE file. Third parties: the continents' outline in the new panel comes from Natural Earth (public domain), decimated; `FFF.ephem` and `fff-kit` are the author's code.
 
 ## Author
 

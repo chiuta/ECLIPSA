@@ -98,7 +98,7 @@ Lade `index.html` herunter und öffne sie im Browser.
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE. Dritte: Die Kontinentkontur im neuen Feld stammt von Natural Earth (gemeinfrei), dezimiert; `FFF.ephem` und `fff-kit` sind Code des Autors.
+Apache-2.0 — siehe Datei LICENSE. Dritte: Die Kontinentkontur im neuen Feld stammt von Natural Earth (gemeinfrei), dezimiert; `FFF.ephem` und `fff-kit` sind Code des Autors.
 
 ## Autor
 
