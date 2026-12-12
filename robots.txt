@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eclipsa.chiuta.ro/sitemap.xml
