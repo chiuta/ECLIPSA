@@ -1,5 +1,9 @@
 # Jurnal de modificări — ECLIPSA
 
+
+## Unreleased
+- a11y: forced-colors focus ring, no smooth scroll under reduced motion; test tests/a11y-css.test.mjs.
+
 ## 2.2.5 — 2026-12-13
 
 - SEO: `<title>` și descrierea mutate la începutul `<head>` (erau după sute de KB de cod), descriere scurtată la sub 160 de caractere; adăugate `canonical`, Open Graph/Twitter cu imagine, JSON-LD `WebApplication`, `meta referrer`, `robots.txt` și `sitemap.xml`

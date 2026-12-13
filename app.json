@@ -16,8 +16,8 @@
   "storageKeys": [
     "eclipsa.lang"
   ],
-  "sizeBytes": 1237989,
-  "sha256": "351678446fb54cd8be68d12887e29d1f80c167f7e8751a45bb67c4d52d87042e",
+  "sizeBytes": 1238267,
+  "sha256": "6ee738869f50921a36e886e2971e1a1aca242c43cf82eda4f4a46f49f2b59ce6",
   "csp": {
     "present": true,
     "directives": {
@@ -73,7 +73,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
